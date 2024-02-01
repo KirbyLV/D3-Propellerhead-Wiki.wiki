@@ -23,3 +23,6 @@ For example:
 
 To get current cue / section names:
 `{osc:d3.showcontrol.sectionhint:s}`
+
+To display text of osc string:
+`{osc:d3.path.var:s}`

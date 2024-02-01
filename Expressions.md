@@ -10,6 +10,8 @@ For example:
 
 `screen:screenname`
 
+List of Objects:
+
 ### Devices
 
 # Functions Allowed in Expressions:

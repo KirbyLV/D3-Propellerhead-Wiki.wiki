@@ -18,11 +18,16 @@ List of Objects:
 
 
 # Expression Examples:
-
-**Dynamic call to get current filename from a layer:**
-`{TransportManager:default.player.activeLayers[1].module.video.video_file.description:s}`
-
 Enclose the entire expression in {} in order to have the expression return the evaluated value rather than the expression itself.
+
+### **Simple call to a specific layer**
+
+`{Module:myVideoLayer._xxx_:s}`
+
+
+### **Dynamic call to get current filename from a layer:**
+
+`{TransportManager:default.player.activeLayers[1].module.video.video_file.description:s}`
 
 `TransportManager` = Object type
 
@@ -43,9 +48,10 @@ Enclose the entire expression in {} in order to have the expression return the e
 `:s` = return data in string format
 
 
-To get current cue / section names:
+### **To get current cue / section names:**
 
 `{osc:d3.showcontrol.sectionhint:s}`
 
-To display text of osc string:
+
+### **To display text of osc string:**
 `{osc:d3.path.var:s}`

@@ -19,6 +19,8 @@ List of Objects:
 [Math Expressions](https://help.disguise.one/en/Content/Configuring/Expressions/Math-Expressions.htm)
 
 # Expression Examples:
+Note that _any_ spaces in an object name need the spaces replaced with underscores
+
 Enclose the entire expression in {} in order to have the expression return the evaluated value rather than the expression itself.
 
 ### **Simple call to a specific layer**

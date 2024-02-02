@@ -16,6 +16,7 @@ List of Objects:
 
 # Functions Allowed in Expressions:
 
+[Math Expressions](https://help.disguise.one/en/Content/Configuring/Expressions/Math-Expressions.htm)
 
 # Expression Examples:
 Enclose the entire expression in {} in order to have the expression return the evaluated value rather than the expression itself.

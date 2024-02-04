@@ -3,6 +3,8 @@ Propellerheads to fill this out
 # Sources for Expressions:
 `self`
 
+An easy way to find an example of the expression formatting is alt+drag an attribute the "text" parameter of a Text Module.
+
 ### Objects
 General formatting would be `type:objectName.property`
 
@@ -11,6 +13,14 @@ For example:
 `screen:screenname`
 
 List of Objects:
+
+`module`
+`OscDevice`
+`screen`
+`track`
+`TransportManager`
+
+
 
 ### Devices
 
@@ -25,7 +35,7 @@ List of Objects:
 
 ### **Simple call to a specific layer**
 
-`{Module:myVideoLayer._xxx_:s}`
+`{module:myVideoLayer._xxx_:s}`
 
 
 ### **Dynamic call to get current filename from a layer:**

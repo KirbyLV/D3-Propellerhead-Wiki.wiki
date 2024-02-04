@@ -14,7 +14,11 @@ For example:
 
 List of Objects:
 
+any object in the "Track", "Stage", "Transport", or "Device" panels
+
 `ledscreen`
+
+`machine`
 
 `module`
 

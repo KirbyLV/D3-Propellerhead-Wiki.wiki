@@ -3,7 +3,7 @@ Propellerheads to fill this out
 # Sources for Expressions:
 `self`
 
-An easy way to find an example of the expression formatting is alt+drag an attribute the "text" parameter of a Text Module.
+An easy way to find an example of the expression formatting is to alt+drag an attribute to the "text" parameter of a Text Module.
 
 ### Objects
 General formatting would be `type:objectName.property`

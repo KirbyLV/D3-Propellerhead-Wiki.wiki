@@ -32,8 +32,6 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 
 
 
-### Devices
-
 # Functions Allowed in Expressions:
 
 [Math Expressions](https://help.disguise.one/en/Content/Configuring/Expressions/Math-Expressions.htm)

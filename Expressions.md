@@ -79,7 +79,7 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 
 ### Module Attributes
 
-_module:VT _
+_module:VT_
 
 		  acesExposure
 		      Type: float
@@ -216,7 +216,7 @@ _module:VT _
 		  yCol
 		      Type: float1   
 
-_module:VT.video
+_module:VT.video_
 		  
 		  Video_Input_
 		      Type: LogicalVideoInDevice::RP

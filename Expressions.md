@@ -216,7 +216,9 @@ _module:VT _
 		  yCol
 		      Type: float1   
 
-_module:VT.video Video_Input_
+_module:VT.video
+		  
+		  Video_Input_
 		      Type: LogicalVideoInDevice::RP
 		
 		  acesExposure

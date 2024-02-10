@@ -77,7 +77,7 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 ### **To display text of osc string:**
 `{osc:d3.path.var:s}`
 
-### Module Attributes
+### Module Attributes (where `module` references a layer named "VT")
 
 _module:VT_
 

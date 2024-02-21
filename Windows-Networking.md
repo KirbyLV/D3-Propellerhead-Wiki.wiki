@@ -1,3 +1,11 @@
+# Windows Adapter Settings
+
+[Start]
+
+Ncpa.cpl
+
+[enter]
+
 # Private Networks
 The easiest way I have found to define network connections as public or private is via Microsoft PowerShell. Ensure you are running PowerShell Elevated (Run as Administrator) and execute the following code:
 

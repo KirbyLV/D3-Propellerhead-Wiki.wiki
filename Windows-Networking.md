@@ -85,3 +85,17 @@ Navigate to Local Computer Policy > Windows Settings > Security Settings > Netwo
 In the resulting dialog, change the value under “Network Location” to select the radial next to “User can change location”
 
 After this change is applied, try to run the command in PowerShell Elevated again.
+
+# Set IP via Command Line
+
+Using Netsh to set details
+```
+netsh interface ipv4 show config
+```
+Take note of the interface name within quotations. Then:
+`netsh interface ipv4 set address name="YOUR INTERFACE NAME" static IP_ADDRESS SUBNET_MASK GATEWAY`
+
+For example:
+```
+netsh interface ipv4 set address name="Ethernet 4" static 10.22.22.110 255.255.255.0 10.22.22.1
+```

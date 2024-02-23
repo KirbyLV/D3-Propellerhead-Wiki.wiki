@@ -46,6 +46,11 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 `{module:myVideoLayer._xxx_:s}`
 
 
+### **Return name of a specific layer**
+
+`{module:mVideoLayer.layer.name:s}
+
+
 ### **Dynamic call to get current filename from a layer:**
 
 `{TransportManager:default.player.activeLayers[1].module.video.video_file.description:s}`

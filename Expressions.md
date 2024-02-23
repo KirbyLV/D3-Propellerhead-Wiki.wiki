@@ -48,7 +48,7 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 
 ### **Return name of a specific layer**
 
-`{module:mVideoLayer.layer.name:s}
+`{module:myVideoLayer.layer.name:s}
 
 
 ### **Dynamic call to get current filename from a layer:**

@@ -53,7 +53,7 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 
 ### **Dynamic call to get current filename from a layer:**
 
-`{TransportManager:default.player.activeLayers[1].module.video.video_file.description:s}`
+`{TransportManager:default.player.activeLayers[1].module.video.video_file.descriptionExtended:s}`
 
 `TransportManager` = Object type
 
@@ -69,7 +69,7 @@ any object in the "Track", "Stage", "Transport", or "Device" panels
 
 `video_file` = attribute of _video_. May return none.
 
-`description` = shortest version of the name of _video_file_
+`descriptionExtended` = shortest version of the name of _video_file_
 
 `:s` = return data in string format
 

@@ -1,5 +1,9 @@
 # Stage Window
+## Transports
+* OSC Transport in/out messages can be edited to anything you want
 
+## Patch Window
+* Alt+Dragging from a module to the Patch window sends the DMX values _out_ as opposed to receiving them.
 
 # Feed Window
 

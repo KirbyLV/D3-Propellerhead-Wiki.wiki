@@ -41,15 +41,27 @@ Restaurant log, categorized by city
 # Las Vegas
 ## Off Strip
 
+### Mix / American
+[Carson Kitchen](https://www.carsonkitchen.com/las/index.html)
+
 ### Indian
 [Ashiana](https://ashianafresh.com)
 
 ### Italian
 [Al Solido Posto](https://www.alsolito.com)
 [La Strega](https://www.lastregalv.com)
+[Pieros](https://pieroscuisine.com)
 
 ### Pizza
 [00 Pie & Pub](https://www.doublezeropie.com)
+
+### Steak
+
+
+### Coffee
+[Makers and Finders](https://www.makerslv.com)
+[Vesta](https://www.makerslv.com)
+[Bad Owl](https://www.badowlcoffee.com)
 
 ## On Strip
 

@@ -11,6 +11,7 @@ Restaurant log, categorized by city
 
 ### Chinese
 [Birds of a Feather](https://birdsofafeatherny.com)
+[Joes Shanghai](https://www.joeshanghairestaurants.com)
 
 ### French
 [Quality Bistro](https://www.qualitybistro.com)

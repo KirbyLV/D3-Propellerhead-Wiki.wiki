@@ -24,6 +24,7 @@ Restaurant log, categorized by city
 [Supper](https://www.supperrestaurant.com/dinner-menus)
 [The Meatball Shop](https://www.themeatballshop.com)
 [Becco](https://www.becco-nyc.com)
+[Terre](https://www.terrebk.com)
 
 ### Korean
 [Cote](https://www.cotekoreansteakhouse.com/nycdinnermenu)

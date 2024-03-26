@@ -1,5 +1,5 @@
 # R25.0.3
-
+List of Options with some commentary [here](https://docs.google.com/spreadsheets/d/1COiO4yHHjbzPKJARcT3qaPJk883BZ2Jsa7mkZmecHXo/edit?usp=sharing)
 * GPUFanSpeedPercentOverride
 * RgbEasyVideoFormat
 * allocateExtraMB
@@ -34,7 +34,7 @@
 * debugSockPuppetTimecode
 * debugTextureLifetimes
 * defaultDetachedBankEditorResources
-* deferActorStartup
+* deferActorStartup: starting project doesn't start Actors. User must manually start the Actors.
 * disableActiveLatencyPhaseAdjustment
 * disableAlignmentTransport
 * disableAltTab
@@ -235,7 +235,7 @@
 * projectorDepthBuffersVisible
 * projectorDeviceMaxActiveTasks
 * projectorDeviceThreadPoolSize
-* propSelectionPriority
+* propSelectionPriority: Change prop selection priority in 3d viewport by cursor. Set to 10 to be equal to Screens. 11 to be selected over screens.
 * renderStreamTransmissionSpeed
 * renderstreamBufferSize
 * reportMainThreadHangMsec

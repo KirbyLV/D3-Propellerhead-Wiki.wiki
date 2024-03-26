@@ -2,39 +2,39 @@ Restaurant log, categorized by city
 
 # NYC
 ### Bagels
-[Leos](https://leosbagels.com)
-[Liberty Bagel](https://libertybagels.com)
+[Leos](https://leosbagels.com);
+[Liberty Bagel](https://libertybagels.com);
 
 ### Mix / American
-[Monkey Bar](https://nycmonkeybar.com)
+[Monkey Bar](https://nycmonkeybar.com);
 [Burger Joint](https://www.burgerjointny.com)
 
 ### Chinese
-[Birds of a Feather](https://birdsofafeatherny.com)
+[Birds of a Feather](https://birdsofafeatherny.com);
 [Joes Shanghai](https://www.joeshanghairestaurants.com)
 
 ### French
 [Quality Bistro](https://www.qualitybistro.com)
 
 ### Indian
-[Indian Accent](https://www.indianaccent.com/newyork)
+[Indian Accent](https://www.indianaccent.com/newyork);
 [Drunken Monkey](http://www.drunkenmunkey.com/#ourstory)
 
 ### Italian
-[Supper](https://www.supperrestaurant.com/dinner-menus)
-[The Meatball Shop](https://www.themeatballshop.com)
-[Becco](https://www.becco-nyc.com)
+[Supper](https://www.supperrestaurant.com/dinner-menus);
+[The Meatball Shop](https://www.themeatballshop.com);
+[Becco](https://www.becco-nyc.com);
 [Terre](https://www.terrebk.com)
 
 ### Korean
 [Cote](https://www.cotekoreansteakhouse.com/nycdinnermenu)
 
 ### Sushi
-[Shuko](https://www.shukonyc.com)
+[Shuko](https://www.shukonyc.com);
 [Rule of Thirds](https://www.thirdsbk.com)
 
 ### Cocktails
-[Death and Co](https://www.deathandcompany.com)
+[Death and Co](https://www.deathandcompany.com);
 [The Rickey](https://taogroup.com/venues/the-rickey-cocktail-lounge-new-york/)
 
 ***
@@ -49,8 +49,8 @@ Restaurant log, categorized by city
 [Ashiana](https://ashianafresh.com)
 
 ### Italian
-[Al Solido Posto](https://www.alsolito.com)
-[La Strega](https://www.lastregalv.com)
+[Al Solido Posto](https://www.alsolito.com);
+[La Strega](https://www.lastregalv.com);
 [Pieros](https://pieroscuisine.com)
 
 ### Pizza
@@ -60,8 +60,8 @@ Restaurant log, categorized by city
 
 
 ### Coffee
-[Makers and Finders](https://www.makerslv.com)
-[Vesta](https://www.makerslv.com)
+[Makers and Finders](https://www.makerslv.com);
+[Vesta](https://www.makerslv.com);
 [Bad Owl](https://www.badowlcoffee.com)
 
 ## On Strip

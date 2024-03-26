@@ -29,6 +29,9 @@ Restaurant log, categorized by city
 [Death and Co](https://www.deathandcompany.com)
 [The Rickey](https://taogroup.com/venues/the-rickey-cocktail-lounge-new-york/)
 
+
+***
+
 # Las Vegas
 
 

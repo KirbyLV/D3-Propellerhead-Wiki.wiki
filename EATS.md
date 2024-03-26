@@ -39,5 +39,19 @@ Restaurant log, categorized by city
 ***
 
 # Las Vegas
+##Off Strip
 
+### Indian
+[Ashiana](https://ashianafresh.com)
 
+### Italian
+[Al Solido Posto](https://www.alsolito.com)
+[La Strega](https://www.lastregalv.com)
+
+### Pizza
+[00 Pie & Pub](https://www.doublezeropie.com)
+
+##On Strip
+
+### Bagels
+[Bagelmania](https://siegelsbagelmania.com)

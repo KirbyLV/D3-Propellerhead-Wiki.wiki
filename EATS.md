@@ -57,7 +57,8 @@ Restaurant log, categorized by city
 [00 Pie & Pub](https://www.doublezeropie.com)
 
 ### Steak
-
+[Herbs and Rye](https://www.herbsandrye.com)
+[Cleaver](https://www.cleaverlasvegas.com)
 
 ### Coffee
 [Makers and Finders](https://www.makerslv.com);

@@ -39,7 +39,7 @@ Restaurant log, categorized by city
 ***
 
 # Las Vegas
-##Off Strip
+## Off Strip
 
 ### Indian
 [Ashiana](https://ashianafresh.com)
@@ -51,7 +51,7 @@ Restaurant log, categorized by city
 ### Pizza
 [00 Pie & Pub](https://www.doublezeropie.com)
 
-##On Strip
+## On Strip
 
 ### Bagels
 [Bagelmania](https://siegelsbagelmania.com)

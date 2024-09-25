@@ -1,4 +1,5 @@
-Propellerheads to fill this out
+Please note that the new docs on the help.disguise.one site are _much_ better regarding expressions.
+Also, Expression Variable devices and layers are your new friends.
 
 # Sources for Expressions:
 `self`

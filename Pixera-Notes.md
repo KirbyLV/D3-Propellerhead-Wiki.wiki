@@ -1,4 +1,4 @@
-# API Control
+# Companion API Control
 -In Pixera Control, add the desired module
 
 -Using an API call, or the API function in companiion's pixera module

@@ -35,7 +35,8 @@ Restaurant log, categorized by city
 
 ### Cocktails
 [Death and Co](https://www.deathandcompany.com);
-[The Rickey](https://taogroup.com/venues/the-rickey-cocktail-lounge-new-york/)
+[The Rickey](https://taogroup.com/venues/the-rickey-cocktail-lounge-new-york/);
+[Decibel Sake Bar](https://www.sakebardecibel.com)
 
 ***
 

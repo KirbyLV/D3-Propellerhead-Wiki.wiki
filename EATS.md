@@ -44,7 +44,12 @@ Restaurant log, categorized by city
 ## Off Strip
 
 ### Mix / American
-[Carson Kitchen](https://www.carsonkitchen.com/las/index.html)
+[Carson Kitchen](https://www.carsonkitchen.com/las/index.html);
+[Main St Provisions](https://www.mainstprovisions.com)
+
+### Mexican
+[El Dorado Cantina](https://eldoradocantina.com);
+[Mas Por Favor](https://www.masporfavorlv.com)
 
 ### Indian
 [Ashiana](https://ashianafresh.com)
@@ -52,7 +57,8 @@ Restaurant log, categorized by city
 ### Italian
 [Al Solido Posto](https://www.alsolito.com);
 [La Strega](https://www.lastregalv.com);
-[Pieros](https://pieroscuisine.com)
+[Pieros](https://pieroscuisine.com);
+[Esther's Kitchen](https://www.estherslv.com)
 
 ### Pizza
 [00 Pie & Pub](https://www.doublezeropie.com)
@@ -65,6 +71,12 @@ Restaurant log, categorized by city
 [Makers and Finders](https://www.makerslv.com);
 [Vesta](https://www.makerslv.com);
 [Bad Owl](https://www.badowlcoffee.com)
+
+### Cocktails
+[Velveteen Rabbit](https://velveteenrabbitlv.com);
+[Stray Pirate](https://straypirate.com);
+[Golden Tiki](https://www.thegoldentiki.com)
+
 
 ## On Strip
 

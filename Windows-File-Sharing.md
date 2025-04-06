@@ -6,7 +6,7 @@
    b. type in `net share` and a list of shared directories will populate, with their share names and targeted directory  
    c. If you want to remove old share volumes, you can use `net share {sharename} /DELETE`  
 4. I like to disable password protected file sharing for use in closed production networks and media servers  
-   a. In Windows, open "Advanced Sharing Settings" either be searching it, or navigate through Network Settings - Advance networkd settings - Advanced sharing settings  
+   a. In Windows, open "Advanced Sharing Settings" either be searching it, or navigate through Network Settings - Advance network settings - Advanced sharing settings  
    b. Under "All Networks" turn off password protected sharing  
 
 ***
@@ -18,7 +18,7 @@ This means your group policies are set to disable insecure guest logons in SMB2 
 
 ## Using Group Policy Editor
 1. Select **Start**, type in **gpedit.msc** and select **Edit group policy**
-2. In the left pane under **Local Computer Policy**, navigate to **Computer Configuration\Administrative Templates\Network\Lanman Workstation
+2. In the left pane under **Local Computer Policy**, navigate to **Computer Configuration\Administrative Templates\Network\Lanman Workstation**
 3. Open **Enable insecure guest logons**, select **Enabled**, then select **OK**.
 
 ## Using Powershell

@@ -22,6 +22,6 @@ This means your group policies are set to disable insecure guest logons in SMB2 
 3. Open **Enable insecure guest logons**, select **Enabled**, then select **OK**.
 
 ## Using Powershell
-Run powershell elevated (as administrator) and run the following prompt:
-`Set-SmbClientConfiguration -EnableInsecureGuestLogons $true -Force`
+Run powershell elevated (as administrator) and run the following prompt:  
+`Set-SmbClientConfiguration -EnableInsecureGuestLogons $true -Force`  
 `Set-SmbServerConfiguration -EnableInsecureGuestLogons $true -Force`

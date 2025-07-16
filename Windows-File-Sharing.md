@@ -25,3 +25,22 @@ This means your group policies are set to disable insecure guest logons in SMB2 
 Run powershell elevated (as administrator) and run the following prompt:  
 `Set-SmbClientConfiguration -EnableInsecureGuestLogons $true -Force`  
 `Set-SmbServerConfiguration -EnableInsecureGuestLogons $true -Force`
+
+***
+## Symbolic Links (SymLinks)
+There are two types of SymLinks, hard and soft. Hard makes the software think the files are actually in the symbolic link, Soft is more like a traditional shortcut. Hard links are more useful for media servers.  
+For either hard or soft, you must open a command prompt as administrator and run the following commands, we will use the command structure for directories, not just individual files.  
+
+### Hard links
+`mklink /J [link] [target]`  
+for example: `mklink /J C:\LinkToFolder D:\Media\OriginalAssetsFolder`
+
+### Soft Links (Symbolic Link / shortcut)
+`mklink /D [link] [target]`  
+for example: `mklink /D C:\LinkToFilder D:\Media\OriginalAssetsFolder`
+
+The flags to use are:  
+`no flags` soft link for a file only  
+`/D` soft link for a directory / folder  
+`/H` hard link for a file  
+`/J` hard link for a directory / folder, also known as a directory junction
